@@ -1,0 +1,1 @@
+# No longer needed. Community by Shell Recharge no longer operates. Most stations have been moved to Shell Recharge (see parse_shell.py).

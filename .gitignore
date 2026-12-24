@@ -1,0 +1,24 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+API-key.txt
+api-key.txt
+secrets.json
+
+# Local files
+*-inspection.txt
+*.json
+*.geojson
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Editor settings
+.vscode/
