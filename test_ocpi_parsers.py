@@ -1201,7 +1201,7 @@ class SharedParserTests(unittest.TestCase):
 
         self.assertEqual(feature["properties"]["brand"], "MFG EV Power")
         self.assertEqual(feature["properties"]["operator"], "MFG EV Power")
-        self.assertEqual(feature["properties"]["operator:wikidata"], "Q6918082")
+        self.assertEqual(feature["properties"]["operator:wikidata"], "Q107271358")
         self.assertEqual(feature["properties"]["ref_name:ocpi:location"], "Test site")
         self.assertEqual(feature["properties"]["ref:ocpi:location"], "site-1")
 

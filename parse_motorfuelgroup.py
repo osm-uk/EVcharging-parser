@@ -25,7 +25,7 @@ def parse_locations(data):
         properties = {
             "brand": "MFG EV Power",
             "operator": "MFG EV Power",
-            "operator:wikidata": "Q6918082",
+            "operator:wikidata": "Q107271358",
             "ref_name:ocpi:location": site["name"],
             "ref:ocpi:location": site["id"],
             "source:ref:ocpi:location": SOURCE_REF,
